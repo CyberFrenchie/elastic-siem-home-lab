@@ -110,4 +110,4 @@ See [macOS-SIEM-Lab-Writeup.md](./macOS-SIEM-Lab-Writeup.md) for the complete do
 ---
 
 *Part of a personal detection engineering and threat intelligence portfolio.*  
-*Author: Sam Dalgleish — [cyberfrenchie.github.io](https://cyberfrenchie.github.io)*
+*Author: Sam Dalgleish 
